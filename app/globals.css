@@ -10,6 +10,8 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-glacial: var(--font-glacial-indifference);
+  --font-segoe: var(--font-segoe-ui);
 }
 
 @media (prefers-color-scheme: dark) {
